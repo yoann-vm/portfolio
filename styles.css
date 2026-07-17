@@ -1,0 +1,349 @@
+:root {
+    --color1: #5876CA;
+    --color2: #F2F2F2;
+    --color3: #0e0e12;
+    --color4: #181820;
+}
+
+html,
+body {
+    overflow-x: clip;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color3);
+    color: var(--color2);
+    font-family: 'Nunito', sans-serif;
+    letter-spacing: 1px;
+}
+
+header {
+    position: absolute;
+    width: 100%;
+    background-color: #0e0e1257;
+    backdrop-filter: blur(4px);
+    border-bottom: 0.5px solid white;
+    padding: 1rem 2rem;
+    box-shadow: none;
+    z-index: 20;
+}
+
+.navbar {
+    background: transparent;
+    position: relative;
+    z-index: 10;
+}
+
+.navbar-brand,
+.navbar-brand:hover {
+    font-family: 'Oldenburg', sans-serif;
+    filter: drop-shadow(0 0 10px rgb(108, 9, 189));
+    font-size: 30px;
+    color: var(--color2) !important;
+    line-height: 1;
+}
+
+.navbrand-span {
+    color: var(--color1) !important;
+    filter: drop-shadow(0 0 15px rgb(147, 203, 225));
+    font-size: 14px;
+    margin-top: 0px;
+    padding-top: 10px;
+}
+
+.nav-link {
+    color: var(--color2);
+    transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active:hover {
+    color: var(--color1) !important;
+    filter: drop-shadow(0 0 13px white);
+    border-radius: 10px !important;
+}
+
+.nav-link.active {
+    color: inherit !important;
+    background: none !important;
+    font-weight: inherit !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.navbar-toggler {
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+    background: transparent !important;
+    padding: 0;
+}
+
+.navbar-toggler:focus,
+.navbar-toggler:active,
+.navbar-toggler:not(.collapsed) {
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+    background: transparent !important;
+}
+
+.toggler-bar {
+    display: block;
+    width: 24px;
+    height: 3.2px;
+    background-color: var(--color1);
+    margin: 6px 0;
+}
+
+.navbar-toggler:not(.collapsed) .toggler-bar:nth-child(1) {
+    animation: spinTop 0.6s forwards cubic-bezier(.25, .8, .25, 1);
+}
+
+.navbar-toggler:not(.collapsed) .toggler-bar:nth-child(2) {
+    animation: spinBottom 0.6s forwards cubic-bezier(.25, .8, .25, 1);
+}
+
+.navbar-toggler.collapsed .toggler-bar:nth-child(1) {
+    animation: resetTop 0.5s forwards cubic-bezier(.34, 1.56, .64, 1);
+}
+
+.navbar-toggler.collapsed .toggler-bar:nth-child(2) {
+    animation: resetBottom 0.5s forwards cubic-bezier(.34, 1.56, .64, 1);
+}
+
+@keyframes spinTop {
+    0% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    100% {
+        transform: translateY(4.5px) rotate(405deg);
+    }
+}
+
+@keyframes spinBottom {
+    0% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    100% {
+        transform: translateY(-4.5px) rotate(-405deg);
+    }
+}
+
+@keyframes resetTop {
+    0% {
+        transform: translateY(4.5px) rotate(405deg);
+    }
+
+    70% {
+        transform: translateY(-2px) rotate(20deg);
+    }
+
+    100% {
+        transform: translateY(0) rotate(0deg);
+    }
+}
+
+@keyframes resetBottom {
+    0% {
+        transform: translateY(-4.5px) rotate(-405deg);
+    }
+
+    70% {
+        transform: translateY(2px) rotate(-20deg);
+    }
+
+    100% {
+        transform: translateY(0) rotate(0deg);
+    }
+}
+
+body:not(.burger-started) .toggler-bar {
+    animation: none !important;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100dvh;
+    background:
+        linear-gradient(to bottom,
+            rgba(0, 0, 0, 0.9) 0%,
+            rgba(0, 0, 0, 0.359) 20%,
+            rgba(0, 0, 0, 0.359) 80%,
+            rgba(0, 0, 0, 0.9) 100%),
+        linear-gradient(to right,
+            rgba(14, 14, 18, 0.8) 0%,
+            rgba(14, 14, 18, 0.4) 30%,
+            rgba(14, 14, 18, 0.0) 50%,
+            rgba(14, 14, 18, 0.4) 70%,
+            rgba(14, 14, 18, 0.8) 100%),
+        url("img/hero-portfolio.jpg") center/cover no-repeat;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.hero p {
+    color: var(--color1);
+    font-size: 19px;
+}
+
+.btn-glass {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(6px);
+    color: #fff;
+    transition: all 0.3s;
+    padding: 10px 20px;
+}
+
+.btn-glass:hover {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    background: #5876ca2e;
+    filter: drop-shadow(0 0 2px var(--color1));
+    box-shadow: 0 0 5.5px rgba(255, 255, 255, 0.7);
+    transform: scale(1.05);
+}
+
+.project-card {
+    background-color: var(--color4);
+    border: none;
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.project-card:hover {
+    transform: translateY(-3px);
+    filter: drop-shadow(0 0 5px var(--color1));
+}
+
+.project-card .project-desc {
+    flex: 1;
+}
+
+.project-card a.btn {
+    margin-top: auto;
+}
+
+h5 {
+    color: #C9CBD3;
+}
+
+.project-card p {
+    color: #B5B8C1;
+}
+
+.project-icon {
+    font-size: 2.5rem;
+    color: var(--color1);
+    margin-bottom: 10px;
+}
+
+h2 {
+    filter: drop-shadow(0 0 20px var(--color1));
+}
+
+.about img {
+    box-shadow: 0 0 20px rgba(255, 150, 255, 0.15);
+}
+
+.about {
+    background-color: #121218;
+    padding: 80px 32px;
+}
+
+.about-intro {
+    font-size: 19px;
+    color: #C9CBD3;
+    margin-bottom: 16px;
+}
+
+.about-text {
+    color: #B5B8C1;
+    margin-bottom: 32px;
+    
+}
+
+.skills-list {
+    list-style: none;
+}
+
+.skills-list li {
+    color: #B5B8C1;
+    margin-bottom: 10px;
+}
+
+.skills-list i {
+    color: var(--color1);
+    font-size: 25px;
+}
+
+.contact-links a {
+    color: var(--color1);
+    text-decoration: none;
+    margin: 30px 25px;
+    font-size: 19px;
+    display: inline-flex;
+    gap: 10px;
+    transition: opacity 0.3s, transform 0.3s;
+}
+
+.contact-links a:hover {
+    opacity: 0.8;
+    transform: translateY(-3px);
+}
+
+.contact-links i {
+    font-size: 26px;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .btn-glass {
+        width: 70%;
+    }
+
+    .navbar-nav {
+        margin-top: 30px;
+    }
+
+    header {
+        padding-right: 0;
+        padding-left: 0;
+    }
+
+    .navbar-name,
+    .navbrand-span {
+        padding-left: 32px !important;
+    }
+
+    .nav-link {
+        padding-left: 32px;
+    }
+
+    .navbar-toggler {
+        padding-right: 32px;
+    }
+}

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Yoann</title>
+  <link rel="icon" type="image/png" href="img/iconportfolio.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Oldenburg&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="70">
+
+  <header>
+    <nav class="navbar navbar-expand-md" id="navbar">
+
+      <div class="d-flex flex-column">
+        <a class="navbar-brand m-0 p-0 navbar-name" href="#">
+          { Yoann. }
+        </a>
+        <span class="text-muted navbrand-span">
+          Développeur Web & Python
+        </span>
+      </div>
+
+      <button class="navbar-toggler collapsed ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+        onclick="start()">
+        <span class="toggler-bar"></span>
+        <span class="toggler-bar"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#hero">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projets</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <h1 data-aos="fade-down">Nouvelle voie,<br>même passion : créer</h1>
+    <p data-aos="fade-up">Développeur Web & Python issu d'un parcours atypique</p>
+    <a href="#projects" class="btn btn-glass mt-4">Voir mes projets</a>
+  </section>
+
+  <section id="projects" class="container py-5">
+    <h2 class="text-center mb-5" data-aos="fade-up">Mes Projets</h2>
+    <div class="row g-5">
+      <div class="col-lg-4" data-aos="zoom-out-up" data-aos-delay="150">
+        <div class="card project-card align-items-center p-3">
+          <i class="bi bi-code-slash project-icon"></i>
+          <h5>Sara Federici - Site Professionnel</h5>
+          <p>HTML, CSS, Bootstrap, JavaScript</p>
+          <p class="project-desc">
+            Développement du site d'une guide indépendante : <br>
+            design premium, structure sémantique, pages dédiées, animations douces
+            et optimisation mobile.
+          </p>
+          <a href="https://sarafedericitour.com" target="_blank" class="btn btn-glass">Voir le projet</a>
+        </div>
+      </div>
+
+      <div class="col-lg-4" data-aos="zoom-out-up" data-aos-delay="300">
+        <div class="card project-card align-items-center p-3">
+          <i class="bi bi-code-slash project-icon"></i>
+          <h5>Beauty C' Nails - Site Vitrine</h5>
+          <p>HTML, CSS, Bootstrap, JavaScript</p>
+          <p class="project-desc">
+            Création d'un site vitrine moderne pour un salon de beauté : <br>design pastel, animations fluides,
+            navbar responsive et optimisation mobile.
+          </p>
+          <a href="https://yoann-vm.github.io/beautycnails/" target="_blank" class="btn btn-glass">Voir le projet</a>
+        </div>
+      </div>
+
+      <div class="col-lg-4" data-aos="zoom-out-up" data-aos-delay="450">
+        <div class="card project-card align-items-center p-3">
+          <i class="fa-brands fa-python project-icon"></i>
+          <h5>Convertisseur Python</h5>
+          <p>Python, Tkinter</p>
+          <p class="project-desc">
+            Outil Python permettant de convertir unités et formats.
+          </p>
+          <a href="https://github.com/yoann-vm/convertisseur" target="_blank" class="btn btn-glass">Voir le projet</a>
+        </div>
+      </div>
+
+      <!-- <div class="col-lg-4" data-aos="zoom-out-up" data-aos-delay="600">
+        <div class="card project-card align-items-center p-3">
+          <i class="fa-brands fa-python project-icon"></i>
+          <h5></h5>
+          <p></p>
+          <p class="project-desc"></p>
+          <a href="https://github.com/yoann-vm/convertisseur" target="_blank" class="btn btn-glass">Voir le projet</a>
+        </div>
+      </div> -->
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container">
+      <h2 class="text-center mb-5" data-aos="fade-up">À propos de moi</h2>
+      <div class="row align-items-center">
+        <div class="col-md-4 text-center" data-aos="fade-right" data-aos-delay="400">
+          <img src="img/profilpic.jpeg" class="about-photo rounded-circle w-100" alt="Yoann">
+        </div>
+        <div class="col-md-8" data-aos="fade-left" data-aos-delay="800">
+          <p class="about-intro">
+            Ancien menuisier et professionnel de la restauration, je me reconvertis dans le développement web avec une
+            approche concrète, rigoureuse et orientée solutions.
+          </p>
+          <p class="about-text">
+            J'aime transformer des idées en projets réels : sites modernes, interfaces fluides, outils Python pratiques.
+            Mon objectif : créer des expériences simples, efficaces et élégantes.
+          </p>
+          <ul class="skills-list">
+            <li><i class="fa-brands fa-python"></i> Python, Django</li>
+            <li><i class="bi bi-code-slash"></i> HTML, CSS, Bootstrap, JavaScript</li>
+            <li><i class="bi bi-git"></i> Git & GitHub</li>
+            <li><i class="bi bi-people"></i> Travail d'équipe & Adaptabilité</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section id="contact" class="text-center py-5">
+    <h2 data-aos="zoom-in">Connectons-nous</h2>
+
+    <div class="contact-links mt-4" data-aos="zoom-in" data-aos-delay="300">
+      <a href="https://github.com/yoann-vm" target="_blank">
+        <i class="fa-brands fa-github"></i> GitHub
+      </a>
+
+      <a href="https://fr.linkedin.com/in/yoann-vitorino-marinho-7596b5410" target="_blank">
+        <i class="fa-brands fa-linkedin"></i> LinkedIn
+      </a>
+
+      <a href="mailto:yoann.marinho@hotmail.fr">
+        <i class="fa-solid fa-envelope"></i> Email
+      </a>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 900, once: false });
+  </script>
+  <script>
+    function start() {
+      document.body.classList.add("burger-started");
+    }
+  </script>
+
+</body>
+
+</html>
